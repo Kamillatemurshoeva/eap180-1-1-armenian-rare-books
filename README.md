@@ -25,6 +25,8 @@ Scraper and structured metadata dataset for the **Armenian Rare Books: 1512–18
 
 ## Notes
 
+Some fields were not kept as separate columns because they are constant or not analytically useful for this dataset.
+
 language: Armenian  
 script: Armenian  
 material: paper  
